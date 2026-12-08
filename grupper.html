@@ -12,7 +12,7 @@
 <body>
   <!-- ===== Topmenu (samme på alle sider) ===== -->
   <header class="topbar">
-    <a href="index.html" class="logo">Calendos</a>
+    <a href="index.html" class="logo"><img src="static/img/logo.png" alt="">Calendos</a>
     <nav class="menu">
       <a href="index.html">Min kalender</a>
       <a href="anbefalinger.html">Anbefalinger</a>
@@ -28,32 +28,27 @@
     </section>
 
     <div class="to-kolonner bred">
-      <!-- Vælg gruppe og medlemmer. TODO (JS): hent venner og lav en gruppe -->
+      <!-- Vælg gruppe og medlemmer. grupper.js henter vennerne -->
       <section class="kort">
         <h2>Ny gruppe</h2>
         <label for="gruppe-navn">Gruppenavn</label>
         <input type="text" id="gruppe-navn" placeholder="Fx Fredagsbar-holdet">
+        <label for="gruppe-dato">Vælg en dato i den uge, I vil mødes</label>
+        <input type="date" id="gruppe-dato">
         <h3>Medlemmer</h3>
-        <div id="medlemmer" class="tags">
-          <label class="tag"><input type="checkbox" value="emil"> Eksempel: Emil</label>
-        </div>
+        <div id="medlemmer" class="tags"></div>
         <button id="find-tid" class="knap">Find fælles fritid</button>
       </section>
 
-      <!-- Resultat. TODO (JS): marker de timer hvor ALLE er ledige -->
+      <!-- Resultat. grupper.js markerer de tider, hvor ALLE er ledige -->
       <section class="kort">
         <h2>Ledige tidspunkter</h2>
+        <p id="gruppe-tekst" class="undertekst">Vælg medlemmer og tryk på "Find fælles fritid".</p>
         <table id="ledig-tabel" class="ledig-tabel">
           <thead>
             <tr><th></th><th>Man</th><th>Tir</th><th>Ons</th><th>Tor</th><th>Fre</th><th>Lør</th><th>Søn</th></tr>
           </thead>
-          <tbody>
-            <tr><th>10–12</th><td></td><td></td><td></td><td></td><td></td><td class="ledig"></td><td class="ledig"></td></tr>
-            <tr><th>12–14</th><td></td><td></td><td></td><td></td><td></td><td class="ledig"></td><td></td></tr>
-            <tr><th>14–16</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-            <tr><th>16–18</th><td></td><td class="ledig"></td><td></td><td></td><td class="ledig"></td><td></td><td></td></tr>
-            <tr><th>18–20</th><td class="ledig"></td><td></td><td></td><td class="ledig"></td><td class="ledig"></td><td></td><td></td></tr>
-          </tbody>
+          <tbody></tbody>
         </table>
         <p class="forklaring"><span class="prik ledig"></span> = alle har fri</p>
       </section>

@@ -22,6 +22,7 @@
   border-radius: 999px;
   background: var(--primaer-lys);
   color: var(--primaer);
+  text-transform: capitalize;   /* stort begyndelsesbogstav */
 }
 .meta { margin: 0 0 6px; color: var(--tekst-svag); font-size: 0.9rem; }
 .match { margin: 0 0 12px; color: var(--accent); font-size: 0.85rem; font-weight: 600; }

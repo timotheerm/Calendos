@@ -12,7 +12,7 @@
 <body>
   <!-- ===== Topmenu (samme på alle sider) ===== -->
   <header class="topbar">
-    <a href="index.html" class="logo">Calendos</a>
+    <a href="index.html" class="logo"><img src="static/img/logo.png" alt="">Calendos</a>
     <nav class="menu">
       <a href="index.html">Min kalender</a>
       <a href="anbefalinger.html">Anbefalinger</a>
@@ -28,20 +28,19 @@
     </section>
 
     <div class="to-kolonner bred">
-      <!-- Venneliste. TODO (JS): lav listen ud fra data/users.json -->
+      <!-- Venneliste. venner.js laver listen ud fra data/users.json -->
       <section class="kort">
         <h2>Jeg følger</h2>
         <input type="search" id="soeg-ven" placeholder="Søg efter en ven ...">
-        <ul id="venne-liste" class="liste">
-          <li class="person">
-            <span class="avatar">E</span>
-            <span class="navn">Eksempel: Emil</span>
-            <button class="knap knap-lys">Vis kalender</button>
-          </li>
-        </ul>
+        <ul id="venne-liste" class="liste"></ul>
       </section>
 
-      <!-- Fælles. TODO (JS): vis events og interesser, som du og vennen begge har -->
+      <!-- Den valgte vens kalender, og det som du og vennen har til fælles -->
+      <section class="kort">
+        <h2>Kalender for <span id="ven-navn">...</span></h2>
+        <ul id="ven-kalender" class="liste"></ul>
+      </section>
+
       <section class="kort">
         <h2>Fælles med <span id="valgt-ven">...</span></h2>
         <h3>Samme events</h3>

@@ -12,7 +12,7 @@
 <body>
   <!-- ===== Topmenu (samme på alle sider) ===== -->
   <header class="topbar">
-    <a href="index.html" class="logo">Calendos</a>
+    <a href="index.html" class="logo"><img src="static/img/logo.png" alt="">Calendos</a>
     <nav class="menu">
       <a href="index.html">Min kalender</a>
       <a href="anbefalinger.html" class="aktiv">Anbefalinger</a>
@@ -27,7 +27,7 @@
       <p class="undertekst">Events valgt ud fra dine interesser.</p>
     </section>
 
-    <!-- Interesser. TODO (JS): gem valgte interesser og brug dem til at sortere events -->
+    <!-- Interesser. Bruges til at sortere events -->
     <section class="kort">
       <h2>Mine interesser</h2>
       <div id="interesser" class="tags">
@@ -40,15 +40,19 @@
       </div>
     </section>
 
-    <!-- Liste med anbefalede events. TODO (JS): lav kortene ud fra data/events.json -->
+    <!-- By. Radioknapper, så man kun kan vælge én. Der vises kun events fra den valgte by -->
+    <section class="kort">
+      <h2>Min by</h2>
+      <div id="by" class="tags">
+        <label class="tag"><input type="radio" name="by" value="kobenhavn" checked> København</label>
+        <label class="tag"><input type="radio" name="by" value="aarhus"> Aarhus</label>
+        <label class="tag"><input type="radio" name="by" value="aalborg"> Aalborg</label>
+        <label class="tag"><input type="radio" name="by" value="odense"> Odense</label>
+      </div>
+    </section>
+
+    <!-- Liste med anbefalede events. anbefalinger.js laver kortene ud fra data/events.json -->
     <section id="anbefalet-liste" class="gitter">
-      <article class="event-kort">
-        <span class="kategori">Musik</span>
-        <h3>Eksempel: The Weeknd – koncert</h3>
-        <p class="meta">Royal Arena · Lør 20:00</p>
-        <p class="match">2 venner skal også med</p>
-        <button class="knap">Tilføj til kalender</button>
-      </article>
     </section>
   </main>
 

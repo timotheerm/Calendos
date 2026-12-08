@@ -3,18 +3,56 @@
     "id": "emil",
     "navn": "Emil",
     "interesser": ["musik", "sport"],
-    "events": [1, 2]
+    "events": [1, 2],
+    "egneEvents": [
+      { "titel": "Forelæsning", "dato": "2026-12-07", "start": "10:00", "slut": "12:00" },
+      { "titel": "Arbejde", "dato": "2026-12-09", "start": "14:00", "slut": "20:00" },
+      { "titel": "Fodboldtræning", "dato": "2026-12-10", "start": "18:00", "slut": "20:00" },
+      { "titel": "Forelæsning", "dato": "2026-12-14", "start": "10:00", "slut": "12:00" },
+      { "titel": "Arbejde", "dato": "2026-12-16", "start": "14:00", "slut": "20:00" },
+      { "titel": "Fodboldtræning", "dato": "2026-12-17", "start": "18:00", "slut": "20:00" }
+    ]
   },
   {
     "id": "sara",
     "navn": "Sara",
     "interesser": ["musik", "kunst"],
-    "events": [1]
+    "events": [1, 4, 8],
+    "egneEvents": [
+      { "titel": "Øvelsestime", "dato": "2026-12-08", "start": "12:00", "slut": "14:00" },
+      { "titel": "Kor", "dato": "2026-12-09", "start": "18:00", "slut": "20:00" },
+      { "titel": "Arbejde", "dato": "2026-12-11", "start": "10:00", "slut": "16:00" },
+      { "titel": "Øvelsestime", "dato": "2026-12-15", "start": "12:00", "slut": "14:00" },
+      { "titel": "Kor", "dato": "2026-12-16", "start": "18:00", "slut": "20:00" },
+      { "titel": "Arbejde", "dato": "2026-12-18", "start": "10:00", "slut": "16:00" }
+    ]
   },
   {
     "id": "jonas",
     "navn": "Jonas",
     "interesser": ["mad", "film"],
-    "events": [3]
+    "events": [3, 6],
+    "egneEvents": [
+      { "titel": "Gruppearbejde", "dato": "2026-12-07", "start": "12:00", "slut": "16:00" },
+      { "titel": "Forelæsning", "dato": "2026-12-10", "start": "10:00", "slut": "12:00" },
+      { "titel": "Madklub", "dato": "2026-12-13", "start": "18:00", "slut": "21:00" },
+      { "titel": "Gruppearbejde", "dato": "2026-12-15", "start": "14:00", "slut": "16:00" },
+      { "titel": "Forelæsning", "dato": "2026-12-17", "start": "10:00", "slut": "12:00" },
+      { "titel": "Madklub", "dato": "2026-12-20", "start": "18:00", "slut": "21:00" }
+    ]
+  },
+  {
+    "id": "oskar",
+    "navn": "Oskar",
+    "interesser": ["teknologi", "sport", "film"],
+    "events": [2, 5, 6],
+    "egneEvents": [
+      { "titel": "Forelæsning", "dato": "2026-12-08", "start": "10:00", "slut": "12:00" },
+      { "titel": "Styrketræning", "dato": "2026-12-09", "start": "16:00", "slut": "18:00" },
+      { "titel": "Arbejde", "dato": "2026-12-12", "start": "10:00", "slut": "16:00" },
+      { "titel": "Forelæsning", "dato": "2026-12-15", "start": "10:00", "slut": "12:00" },
+      { "titel": "Styrketræning", "dato": "2026-12-16", "start": "16:00", "slut": "18:00" },
+      { "titel": "Arbejde", "dato": "2026-12-19", "start": "10:00", "slut": "16:00" }
+    ]
   }
 ]

@@ -23,9 +23,27 @@
   border-radius: 6px;
   padding: 6px 8px;
   font-size: 0.8rem;
+  overflow-wrap: anywhere;   /* lange ord må deles, så de bliver i boksen */
 }
 /* Event som en ven også skal til */
 .event-faelles { background: #fef3c7; border-left-color: var(--accent); }
+
+#import-fil { width: 100%; font: inherit; font-size: 0.85rem; }
+#import-tekst { margin-top: 8px; font-size: 0.85rem; }
+
+/* Slet-knap på et event */
+.slet {
+  display: block;
+  margin-top: 4px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--tekst-svag);
+  font: inherit;
+  font-size: 0.75rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
 
 @media (max-width: 900px) {
   .kalender-layout { grid-template-columns: 1fr; }

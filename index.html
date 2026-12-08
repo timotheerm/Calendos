@@ -12,7 +12,7 @@
 <body>
   <!-- ===== Topmenu (samme på alle sider) ===== -->
   <header class="topbar">
-    <a href="index.html" class="logo">Calendos</a>
+    <a href="index.html" class="logo"><img src="static/img/logo.png" alt="">Calendos</a>
     <nav class="menu">
       <a href="index.html" class="aktiv">Min kalender</a>
       <a href="anbefalinger.html">Anbefalinger</a>
@@ -25,7 +25,6 @@
     <section class="side-top">
       <h1>Min kalender</h1>
       <div class="uge-styring">
-        <!-- TODO (JS): knapperne skal skifte uge -->
         <button id="forrige-uge" class="knap knap-lys">&larr; Forrige</button>
         <span id="uge-titel">Uge 48</span>
         <button id="naeste-uge" class="knap knap-lys">Næste &rarr;</button>
@@ -33,49 +32,59 @@
     </section>
 
     <div class="kalender-layout">
-      <!-- Ugeoversigt: 7 dage. TODO (JS): fyld events ind i hver .dag-events -->
+      <!-- Ugeoversigt: 7 dage. kalender.js fylder events ind i hver .dag-events -->
       <section id="uge" class="uge">
-        <div class="dag"><h3>Man</h3><ul class="dag-events"><li class="event">Eksempel: Forelæsning 10:00</li></ul></div>
+        <div class="dag"><h3>Man</h3><ul class="dag-events"></ul></div>
         <div class="dag"><h3>Tir</h3><ul class="dag-events"></ul></div>
         <div class="dag"><h3>Ons</h3><ul class="dag-events"></ul></div>
         <div class="dag"><h3>Tor</h3><ul class="dag-events"></ul></div>
-        <div class="dag"><h3>Fre</h3><ul class="dag-events"><li class="event event-faelles">Eksempel: Koncert 20:00</li></ul></div>
+        <div class="dag"><h3>Fre</h3><ul class="dag-events"></ul></div>
         <div class="dag"><h3>Lør</h3><ul class="dag-events"></ul></div>
         <div class="dag"><h3>Søn</h3><ul class="dag-events"></ul></div>
       </section>
 
-      <!-- Formular til at tilføje et event. TODO (JS): gem eventet når der trykkes -->
-      <aside class="kort">
-        <h2>Tilføj event</h2>
-        <form id="nyt-event-form">
-          <label for="event-titel">Titel</label>
-          <input type="text" id="event-titel" placeholder="Fx Fodbold med Emil" required>
+      <!-- Formular til at tilføje et event. -->
+      <aside>
+        <section class="kort">
+          <h2>Tilføj event</h2>
+          <form id="nyt-event-form">
+            <label for="event-titel">Titel</label>
+            <input type="text" id="event-titel" placeholder="Fx Fodbold med Emil" required>
 
-          <label for="event-dato">Dato</label>
-          <input type="date" id="event-dato" required>
+            <label for="event-dato">Dato</label>
+            <input type="date" id="event-dato" required>
 
-          <div class="to-kolonner">
-            <div>
-              <label for="event-start">Start</label>
-              <input type="time" id="event-start">
+            <div class="to-kolonner">
+              <div>
+                <label for="event-start">Start</label>
+                <input type="time" id="event-start" required>
+              </div>
+              <div>
+                <label for="event-slut">Slut</label>
+                <input type="time" id="event-slut" required>
+              </div>
             </div>
-            <div>
-              <label for="event-slut">Slut</label>
-              <input type="time" id="event-slut">
-            </div>
-          </div>
 
-          <label for="event-kategori">Kategori</label>
-          <select id="event-kategori">
-            <option value="studie">Studie</option>
-            <option value="musik">Musik</option>
-            <option value="sport">Sport</option>
-            <option value="socialt">Socialt</option>
-            <option value="andet">Andet</option>
-          </select>
+            <label for="event-kategori">Kategori</label>
+            <select id="event-kategori">
+              <option value="studie">Studie</option>
+              <option value="musik">Musik</option>
+              <option value="sport">Sport</option>
+              <option value="socialt">Socialt</option>
+              <option value="andet">Andet</option>
+            </select>
 
-          <button type="submit" class="knap">Tilføj</button>
-        </form>
+            <button type="submit" class="knap">Tilføj</button>
+          </form>
+        </section>
+
+        <!-- Importér en kalenderfil. import.js læser filen -->
+        <section class="kort">
+          <h2>Importér kalender</h2>
+          <label for="import-fil">Vælg en .ics- eller .csv-fil</label>
+          <input type="file" id="import-fil" accept=".ics,.csv">
+          <p id="import-tekst" class="undertekst"></p>
+        </section>
       </aside>
     </div>
   </main>
@@ -84,8 +93,9 @@
     <p>Calendos · Grundlæggende datalogi 2026</p>
   </footer>
 
-  <!-- JavaScript: data.js først (fælles datafunktioner), derefter sidens egen fil -->
+  <!-- JavaScript: data.js først (fælles datafunktioner), så import.js (læser kalenderfiler) og til sidst sidens egen fil -->
   <script src="static/js/data.js"></script>
+  <script src="static/js/import.js"></script>
   <script src="static/js/kalender.js"></script>
 </body>
 </html>

@@ -5,8 +5,11 @@
    ========================================================= */
 
 :root {
-  --primaer: #4f46e5;        /* hovedfarve (knapper, links) */
-  --primaer-lys: #eef2ff;    /* lys baggrund til aktive ting */
+  --primaer: #4f46e5;        /* blå: events, kategorier, avatarer og fokus */
+  --primaer-lys: #eef2ff;    /* lys blå baggrund til events og kategorier */
+  --logo: #72335c;           /* samme lilla som logoet – bruges til logo og knapper */
+  --logo-moerk: #5c2849;     /* knap når man holder musen over */
+  --logo-lys: #f5e9f1;       /* lys baggrund til lyse knapper og valgt menupunkt */
   --accent: #f59e0b;         /* fremhævning, fx fælles events */
   --ledig: #22c55e;          /* grøn = ledig tid */
   --tekst: #1f2937;
@@ -43,11 +46,15 @@ body {
   border-bottom: 1px solid var(--kant);
 }
 .logo {
+  display: flex;             /* billede og tekst ved siden af hinanden */
+  align-items: center;
+  gap: 10px;
   font-weight: 700;
   font-size: 1.3rem;
-  color: var(--primaer);
+  color: var(--logo);
   text-decoration: none;
 }
+.logo img { height: 44px; width: auto; display: block; }
 .menu { display: flex; gap: 6px; flex-wrap: wrap; }
 .menu a {
   padding: 8px 14px;
@@ -56,7 +63,7 @@ body {
   text-decoration: none;
 }
 .menu a:hover { background: var(--baggrund); }
-.menu a.aktiv { background: var(--primaer-lys); color: var(--primaer); font-weight: 600; }
+.menu a.aktiv { background: var(--logo-lys); color: var(--logo); font-weight: 600; }
 
 /* ---------- Sideindhold ---------- */
 .indhold {
@@ -101,14 +108,16 @@ input:focus, select:focus { outline: 2px solid var(--primaer); outline-offset: 1
   padding: 9px 16px;
   border: none;
   border-radius: 8px;
-  background: var(--primaer);
+  background: var(--logo);
   color: #fff;
   font: inherit;
   font-weight: 600;
   cursor: pointer;
 }
-.knap:hover { filter: brightness(1.1); }
-.knap-lys { background: var(--primaer-lys); color: var(--primaer); margin-top: 0; }
+.knap:hover { background: var(--logo-moerk); }
+.knap:disabled { opacity: 0.5; cursor: default; }
+.knap-lys { background: var(--logo-lys); color: var(--logo); margin-top: 0; }
+.knap-lys:hover { color: #fff; }   /* ellers bliver det lilla tekst på lilla baggrund */
 
 /* ---------- Tags (interesser) ---------- */
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -122,7 +131,8 @@ input:focus, select:focus { outline: 2px solid var(--primaer); outline-offset: 1
   border-radius: 999px;
   cursor: pointer;
 }
-.tag:has(input:checked) { background: var(--primaer-lys); border-color: var(--primaer); }
+.tag input { accent-color: var(--logo); }   /* checkboks og radioknap bliver lilla */
+.tag:has(input:checked) { background: var(--logo-lys); border-color: var(--logo); color: var(--logo); }
 
 /* ---------- Lister ---------- */
 .liste { list-style: none; padding: 0; margin: 0; }

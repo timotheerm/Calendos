@@ -22,3 +22,5 @@
   color: #fff;
   font-weight: 700;
 }
+
+#faelles-interesser .tag { text-transform: capitalize; cursor: default; }

@@ -33,11 +33,13 @@ calendos/
 │   │   └── <side>.css    Stil kun for én side
 │   ├── js/
 │   │   ├── data.js       Fælles: hent og gem data
+│   │   ├── import.js     Læser kalenderfiler (.ics og .csv)
 │   │   └── <side>.js     JavaScript kun for én side
 │   └── img/              Billeder
 ├── data/
 │   ├── events.json       Eksempel-events
-│   └── users.json        Eksempel-brugere (venner)
+│   ├── users.json        Eksempel-brugere (venner)
+│   └── test-kalender.*   Filer til at teste import (.ics og .csv)
 └── docs/                 Projektbeskrivelse og andre dokumenter
 ```
 

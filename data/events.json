@@ -3,8 +3,9 @@
     "id": 1,
     "titel": "The Weeknd – koncert",
     "kategori": "musik",
+    "by": "kobenhavn",
     "sted": "Royal Arena",
-    "dato": "2026-12-05",
+    "dato": "2026-12-12",
     "start": "20:00",
     "slut": "23:00"
   },
@@ -12,8 +13,9 @@
     "id": 2,
     "titel": "FCK – Brøndby",
     "kategori": "sport",
+    "by": "kobenhavn",
     "sted": "Parken",
-    "dato": "2026-12-06",
+    "dato": "2026-12-13",
     "start": "16:00",
     "slut": "18:00"
   },
@@ -21,9 +23,110 @@
     "id": 3,
     "titel": "Julemarked i Tivoli",
     "kategori": "mad",
+    "by": "kobenhavn",
     "sted": "Tivoli",
-    "dato": "2026-12-07",
+    "dato": "2026-12-14",
     "start": "12:00",
+    "slut": "17:00"
+  },
+  {
+    "id": 4,
+    "titel": "Kunstaften på museet",
+    "kategori": "kunst",
+    "by": "kobenhavn",
+    "sted": "SMK",
+    "dato": "2026-12-10",
+    "start": "17:00",
+    "slut": "20:00"
+  },
+  {
+    "id": 5,
+    "titel": "Foredrag om kunstig intelligens",
+    "kategori": "teknologi",
+    "by": "kobenhavn",
+    "sted": "Den Sorte Diamant",
+    "dato": "2026-12-15",
+    "start": "16:00",
+    "slut": "18:00"
+  },
+  {
+    "id": 6,
+    "titel": "Julefilm i biografen",
+    "kategori": "film",
+    "by": "kobenhavn",
+    "sted": "Grand Teatret",
+    "dato": "2026-12-17",
+    "start": "19:00",
+    "slut": "21:00"
+  },
+  {
+    "id": 7,
+    "titel": "Julekoncert",
+    "kategori": "musik",
+    "by": "aarhus",
+    "sted": "Musikhuset",
+    "dato": "2026-12-11",
+    "start": "19:00",
+    "slut": "21:00"
+  },
+  {
+    "id": 8,
+    "titel": "Kunst og kaffe",
+    "kategori": "kunst",
+    "by": "aarhus",
+    "sted": "ARoS",
+    "dato": "2026-12-13",
+    "start": "12:00",
+    "slut": "14:00"
+  },
+  {
+    "id": 9,
+    "titel": "Street food-aften",
+    "kategori": "mad",
+    "by": "aarhus",
+    "sted": "Aarhus Street Food",
+    "dato": "2026-12-16",
+    "start": "17:00",
+    "slut": "20:00"
+  },
+  {
+    "id": 10,
+    "titel": "Håndboldkamp",
+    "kategori": "sport",
+    "by": "aalborg",
+    "sted": "Sparekassen Danmark Arena",
+    "dato": "2026-12-12",
+    "start": "16:00",
+    "slut": "18:00"
+  },
+  {
+    "id": 11,
+    "titel": "Jazzaften",
+    "kategori": "musik",
+    "by": "aalborg",
+    "sted": "Musikkens Hus",
+    "dato": "2026-12-18",
+    "start": "20:00",
+    "slut": "22:00"
+  },
+  {
+    "id": 12,
+    "titel": "Eventyrfilm for voksne",
+    "kategori": "film",
+    "by": "odense",
+    "sted": "Café Biografen",
+    "dato": "2026-12-11",
+    "start": "19:00",
+    "slut": "21:00"
+  },
+  {
+    "id": 13,
+    "titel": "Robotworkshop",
+    "kategori": "teknologi",
+    "by": "odense",
+    "sted": "SDU",
+    "dato": "2026-12-16",
+    "start": "14:00",
     "slut": "17:00"
   }
 ]
